@@ -1,0 +1,286 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    
+}
+header{
+    align-items: center;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    background-color: white;
+    gap: 40px;
+   position: sticky;
+   top: 0;
+}
+.headerleft{
+    display: flex;
+    align-items: center;
+  
+}
+.logo{
+ 
+    padding: 20px 30px;
+    border-right: 1px solid #ccc;
+}
+.headerAddress{
+    padding: 20px 30px;
+}
+.headerAddress h3{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+.headerAddress p{
+    font-size: 14px;
+}
+.searchBox button{
+font-size: 20px;
+    border: none;
+    padding: 15px;
+    background-color: transparent;
+}
+.searchBox{
+    border-radius: 8px;
+    flex-grow: 1;
+    background-color: #f8f8f8;
+    display: flex;
+    border: 2px solid #f4f4f473;
+}
+.searchBox input{
+    border: none;
+        flex-grow:1 ;
+    background-color: transparent;
+}
+.searchBox input:focus{
+    outline: none;
+}
+.headerBtn{
+    display: flex;
+margin-right: 40px;
+gap: 40PX;
+background-color: white;
+}
+.headerBtn button{
+    font-size: 15PX;
+    padding: 15px;
+    background-color: transparent;
+    border: none;
+}
+.headerBtn button:last-child{
+    background-color: rgb(14, 151, 37);
+    border-radius: 8px;
+    font-weight: bold;
+    color: white;
+}
+.bannerSection{
+   margin: 0px auto;
+    max-width: 1280px;
+}
+.bannerSection img{
+    width: 100%;
+}
+.orderbanner{
+    display: flex;
+    max-width: 1280px;
+    margin: auto;
+   
+}
+.orderbannerItems{
+    margin: 1%;
+    flex-basis: 26%;
+}
+.orderbannerItems img{
+width: 100%;
+
+}
+.categoryItems{
+   
+    flex-basis: 10%;
+}
+.categoryItems img{
+    width: 100%;
+}
+.categorySection{
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+.productSection{
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+padding: 30px 0 0 0;
+}
+    .headingRow h2{
+        font-size: 22px;
+       
+    }
+    .headingRow{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+    .headingRow a{
+
+       font-size: 18px;
+color: green;
+
+
+    }
+.productRow{
+    width: 100%;
+    display: flex;
+margin: 30px 0 0 0;
+gap: 10px;
+flex-wrap: wrap;
+}
+.productItem{
+    flex-basis: 15%;
+    border: 1px solid #cccc;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px 2px #dbd9d9;
+    margin-bottom: 10px;
+    transition: 0.3s;
+    &:hover{
+        scale: 1.05;
+    }
+}
+.productImage{
+    text-align: center;
+    padding: 15px;
+}
+.productImage p{
+background-color: #f8f8f8;
+display: flex;
+padding: 2px;
+align-items: center;
+width: 60px;
+justify-content: center;
+gap: 5px;
+text-align: left;
+font-size: 12px;
+}
+.productcontent{
+    padding: 15px;
+    padding-top: 0;
+}
+.productcontent h3{
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+.productcontent p{
+    font-size: 14px;
+    color: #797777;
+}
+.btn-price-outer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    align-items: center;
+}
+.btn-price-outer button{
+    padding: 5px 15px;
+border: 1px solid  rgb(14, 151, 37);
+    background-color: #f7fff9;
+    border-radius: 8px;
+}
+footer{
+    
+    padding: 40px 0 0 0 ;
+}
+.footer-mid{
+    max-width: 1280px;
+    margin: auto;
+}
+.footer-mid-row1{
+    width: 100%;
+    display: flex;
+    gap: 40px;
+}
+.footer-mid-row1-left{
+    flex-basis: 30%;
+
+}
+.footer-mid-row1-left h3{
+    margin-bottom: 20px;
+}
+.footer-mid-row1-right{
+    flex-basis: 70%;
+  
+}
+.usefullink{
+    display: flex;
+}
+.usefullink1{
+    display: flex;
+    padding-top: 35px;
+    gap: 10px;
+    
+   
+}
+.usefullink ul{
+    flex-basis: 33%;
+    list-style: none;
+}
+.usefullink1 ul{
+    flex-basis: 33%;
+    list-style: none;
+}
+.usefullink  ul li a{
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 15px;
+    color: rgb(102,102,102);
+}
+.usefullink1 ul li a{
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 15px;
+    color: rgb(102,102,102);
+}
+.HeadingRow{
+    display: flex;
+   
+    align-items: center;
+    gap: 15px;
+}
+.footer-mid-row3 p{
+    padding: 20px 0;
+    font-size: 14px;
+    line-height: 20px;
+    color: rgb(102,102,102);
+}
+.footer-mid-row2{
+    background-color: #f3efef;
+    width: 100%;
+    padding: 20px 0px;
+    display: flex;
+}
+.footer-mid-row2 p{
+    flex-basis: 40%;
+    text-align: center;
+    font-size: 14px;
+}
+.appicon{
+    align-items: center;
+    display: flex;
+    flex-basis: 30%;
+   gap: 10px;
+}
+.sociallink {
+width: 40px;
+height: 40px;
+font-size: 40px;
+display: flex;
+align-items: center;
+
+gap: 25px;
+
+
+}
